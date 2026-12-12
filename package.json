@@ -1,0 +1,11 @@
+{
+  "name": "pig-compact-footer",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Show model, usage, cost, and Git status in a compact PiG footer.",
+  "pi": {
+    "extensions": [
+      "extensions/compact-footer"
+    ]
+  }
+}
